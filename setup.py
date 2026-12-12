@@ -37,6 +37,8 @@ OPTIONS = {
         'CFBundleDisplayName': 'Tomado',
     },
     'packages': ['rumps'],
+    # py2app misses this 3.15 stdlib module (needed by selectors)
+    'includes': ['_math_integer'],
     'iconfile': 'icons/tomado.icns',
 }
 

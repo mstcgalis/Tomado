@@ -25,7 +25,7 @@ Please create a Pull Request or Issue if you encounter an error. I'm also always
 
 ## Building from source
 
-Requires Python 3.10+ (framework build) and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.11+ (framework build) and [uv](https://docs.astral.sh/uv/).
 
 ```sh
 git clone https://github.com/mstcgalis/Tomado.git

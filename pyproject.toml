@@ -2,10 +2,10 @@
 name = "tomado"
 version = "0.3.2"
 license = {text = "AGPL-3.0-only"}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "pyobjc-core==12.1",
-    "pyobjc-framework-Cocoa==12.1",
+    "pyobjc-core==13.1",
+    "pyobjc-framework-Cocoa==13.1",
     "rumps==0.4.0",
 ]
 
